@@ -17,7 +17,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { dirname } from "node:path";
 
 const LINE =
-  "The world ends on 14 February 2027, when the sun files a restraining order against Earth for 4.6 billion years of clinginess.";
+  "The world ends on 14 February 2027, when the sun dumps Earth for a younger star after 4.6 billion years of clinginess.";
 
 const MAX_CHARS = 200;
 
